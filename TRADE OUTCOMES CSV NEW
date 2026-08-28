@@ -3,7 +3,7 @@ Trade_ID,Candidate_ID,Pair,Direction,Entry_Time,Entry_Price,Stop_Price,Pip_Multi
 ,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,
 TR-EU-001,HC-EU-001,EURUSD,Long,2020-01-03 09:00,1.11418,1.10965,10000,45.3,1.11871,1.12324,No,No,No,2020-01-03 20:00,1.11594,Friday Close,0.39,0.84,0.84,-0.38,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
-TR-EU-002,HC-EU-002,EURUSD,Short,2020-01-31 15:00,1.10790,1.11180,10000,39.0,1.10400,1.10010,No,No,No,2020-01-31 20:00,1.10945,Friday Close,-0.40,0.00,0.00,-0.39,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
+TR-EU-002,HC-EU-002,EURUSD,Short,2020-01-31 15:00,1.10790,1.11180,10000,39.0,1.10400,1.10010,No,No,No,2020-02-31 15:00,1.10945,Friday Close,-0.40,0.00,0.00,-0.39,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
 TR-EU-003,HC-EU-003,EURUSD,Short,2020-02-27 15:00,1.09962,1.10234,10000,27.2,1.09690,1.09418,No,No,No,2020-02-28 18:00,1.10234,Stop Loss,-1.00,1.17,1.17,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Covid spike caused extreme volitility which stopped us out 
 TR-EU-004,HC-EU-004,EURUSD,Long,2020-03-12 12:00,1.12040,1.11196,10000,84.4,1.12884,1.13728,No,No,No,2020-03-12 15:00,1.11196,Stop Loss,-1.00,1.15,1.15,-1.00,No,BE at 1R / Fixed 2R / Friday Close,No,No trade — strategy conditions not satisfied
 TR-EU-005,HC-EU-005,EURUSD,Long,2020-08-19 15:00,1.19152,1.18972,10000,18.0,1.19332,1.19512,No,No,No,2020-08-19 15:00,1.18972,Stop Loss,-1.00,0.00,0.00,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
