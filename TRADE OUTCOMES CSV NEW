@@ -1,0 +1,100 @@
+Trade_ID,Candidate_ID,Pair,Direction,Entry_Time,Entry_Price,Stop_Price,Pip_Multiplier,Risk_Pips,One_R_Price,Two_R_Target,One_R_Closed ?,One_R_Reached?,BE_Moved?,Exit_Time,Exit_Price,Exit_Reason,Result_R,MFE_R,Post_2R_Max_R,MAE_R,Friday_Close?,Baseline_Model,Manual_Valid?,Notes
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+TR-EU-001,HC-EU-001,EURUSD,Long,2020-01-03 09:00,1.11418,1.10965,10000,45.3,1.11871,1.12324,No,No,No,2020-01-03 20:00,1.11594,Friday Close,0.39,0.84,0.84,-0.38,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-002,HC-EU-002,EURUSD,Short,2020-01-31 15:00,1.10790,1.11180,10000,39.0,1.10400,1.10010,No,No,No,2020-01-31 20:00,1.10945,Friday Close,-0.40,0.00,0.00,-0.39,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
+TR-EU-003,HC-EU-003,EURUSD,Short,2020-02-27 15:00,1.09962,1.10234,10000,27.2,1.09690,1.09418,No,No,No,2020-02-28 18:00,1.10234,Stop Loss,-1.00,1.17,1.17,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Covid spike caused extreme volitility which stopped us out 
+TR-EU-004,HC-EU-004,EURUSD,Long,2020-03-12 12:00,1.12040,1.11196,10000,84.4,1.12884,1.13728,No,No,No,2020-03-12 15:00,1.11196,Stop Loss,-1.00,1.15,1.15,-1.00,No,BE at 1R / Fixed 2R / Friday Close,No,No trade — strategy conditions not satisfied
+TR-EU-005,HC-EU-005,EURUSD,Long,2020-08-19 15:00,1.19152,1.18972,10000,18.0,1.19332,1.19512,No,No,No,2020-08-19 15:00,1.18972,Stop Loss,-1.00,0.00,0.00,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-006,HC-EU-006,EURUSD,Short,2020-09-29 14:00,1.17202,1.17674,10000,47.2,1.16730,1.16258,No,No,No,2020-10-01 12:00,1.17674,Stop Loss,-1.00,0.76,0.76,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-007,HC-EU-007,EURUSD,Long,2020-11-30 20:00,1.19273,1.18854,10000,41.9,1.19692,1.20111,Yes,Yes,Yes,2020-12-01 15:00,1.20113,2R Target,2.00,2.00,5.97,-0.10,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win 
+TR-EU-008,HC-EU-008,EURUSD,Short,2021-03-11 18:00,1.19902,1.20537,10000,63.5,1.19267,1.18632,Yes,Yes,Yes,2021-03-12 20:00,1.19606,Friday Close,0.47,1.26,1.26,-0.02,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-009,HC-EU-009,EURUSD,Short,2021-04-06 18:00,1.18583,1.19318,10000,73.5,1.17848,1.17113,No,No,No,2021-04-09 20:00,1.19032,Friday Close,-0.61,0.00,0.00,-0.94,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-010,HC-EU-010,EURUSD,Long,2021-04-22 19:00,1.19938,1.19426,10000,51.2,1.20450,1.20962,Yes,Yes,Yes,2021-04-23 20:00,1.20962,2R Target,2.00,2.00,2.07,0.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-011,HC-EU-011,EURUSD,Long,2021-05-19 19:00,1.21734,1.21496,10000,23.8,1.21972,1.22210,Yes,Yes,Yes,2021-05-20 16:00,1.22210,2R Target,2.00,2.00,2.79,-0.58,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-012,HC-EU-012,EURUSD,Long,2021-05-25 16:00,1.22399,1.22034,10000,36.5,1.22764,1.23129,No,No,No,2021-05-26 16:00,1.22034,Stop Loss,-1.00,0.73,0.73,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-013,HC-EU-013,EURUSD,Short,2021-07-08 13:00,1.18514,1.18964,10000,45.0,1.18064,1.17614,No,No,No,2021-07-09 20:00,1.18798,Friday Close,-0.63,0.59,0.59,-0.64,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
+TR-EU-014,HC-EU-014,EURUSD,Short,2021-08-13 15:00,1.17764,1.18295,10000,53.1,1.17233,1.16702,No,No,No,2021-08-13 20:00,1.17981,Friday Close,-0.41,0.00,0.00,-0.54,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
+TR-EU-015,HC-EU-015,EURUSD,Short,2021-08-19 10:00,1.16980,1.17428,10000,44.8,1.16532,1.16084,No,No,No,2021-08-20 20:00,1.17022,Friday Close,-0.09,0.76,0.76,-0.15,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small loss
+TR-EU-016,HC-EU-016,EURUSD,Long,2021-08-31 15:00,1.18088,1.17828,10000,26.0,1.18348,1.18608,Yes,Yes,Yes,2021-09-02 14:00,1.18609,2R Target,2.00,2.00,3.86,-0.58,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-017,HC-EU-017,EURUSD,Short,2021-09-17 08:00,1.17779,1.18208,10000,42.9,1.17350,1.16921,Yes,Yes,Yes,2021-09-17 20:00,1.17306,Friday Close,1.10,1.24,1.24,-0.24,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-018,HC-EU-018,EURUSD,Short,2021-10-28 14:00,1.16754,1.17281,10000,52.7,1.16227,1.15700,Yes,Yes,Yes,2021-10-29 15:00,1.15698,2R Target,2.00,2.00,2.66,-0.32,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-019,HC-EU-019,EURUSD,Long,2022-01-18 11:00,1.13854,1.13278,10000,57.6,1.14430,1.15006,No,No,No,2022-01-18 16:00,1.13278,Stop Loss,-1.00,0.11,0.11,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-020,HC-EU-020,EURUSD,Short,2022-01-31 14:00,1.11964,1.13015,10000,105.1,1.10913,1.09862,No,No,No,2022-02-02 10:00,1.13015,Stop Loss,-1.00,0.12,0.12,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-021,HC-EU-021,EURUSD,Short,2022-03-02 12:00,1.11133,1.12332,10000,119.9,1.09934,1.08735,Yes,Yes,Yes,2022-03-04 20:00,1.09344,Friday Close,1.49,1.89,1.89,-0.26,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-022,HC-EU-022,EURUSD,Long,2022-03-30 11:00,1.11349,1.10698,10000,65.1,1.12000,1.12651,No,No,No,2022-03-31 14:00,1.10698,Stop Loss,-1.00,0.00,0.00,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-023,HC-EU-023,EURUSD,Short,2022-05-17 09:00,1.04815,1.05772,10000,95.7,1.03858,1.02901,No,No,No,2022-05-19 15:00,1.05772,Stop Loss,-1.00,0.21,0.21,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-024,HC-EU-024,EURUSD,Long,2022-06-01 16:00,1.06302,1.05329,10000,97.3,1.07275,1.08248,Yes,Yes,Yes,2022-06-03 20:00,1.07206,Friday Close,0.93,1.38,1.38,-0.03,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-025,HC-EU-025,EURUSD,Short,2022-08-10 16:00,1.03593,1.04488,10000,89.5,1.02698,1.01803,Yes,Yes,Yes,2022-08-12 15:00,1.02606,Friday Close,1.10,1.35,1.35,-0.11,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-026,HC-EU-026,EURUSD,Short,2022-08-23 14:00,0.99600,1.00467,10000,86.7,0.98733,0.97866,No,No,No,2022-08-26 18:00,1.00467,Stop Loss,-1.00,0.69,0.69,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Daily chart had instant reclaim of level 
+TR-EU-027,HC-EU-027,EURUSD,Short,2022-09-29 20:00,0.98084,0.99076,10000,99.2,0.97092,0.96100,No,No,No,2022-09-30 20:00,0.98009,Friday Close,0.08,0.74,0.74,-0.46,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,
+TR-EU-028,HC-EU-028,EURUSD,Long,2022-11-15 15:00,1.03642,1.02716,10000,92.6,1.04568,1.05494,No,Yes,No,2022-11-18 20:00,1.03250,Friday Close,-0.42,1.27,1.27,-0.91,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Daily chart had instant reclaim of level 
+TR-EU-029,HC-EU-029,EURUSD,Long,2022-12-15 17:00,1.05940,1.05281,10000,65.9,1.06599,1.07258,Yes,Yes,Yes,2022-12-15 14:00,1.07258,2R Target,2.00,2.00,2.16,-0.02,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-030,HC-EU-030,EURUSD,Long,2023-02-06 17:00,1.07095,1.06603,10000,49.2,1.07587,1.08079,Yes,Yes,Yes,2023-02-07 18:00,1.07095,Breakeven,0.00,1.16,1.66,-0.82,No,BE at 1R / Fixed 2R / Friday Close,Yes,
+TR-EU-031,HC-EU-031,EURUSD,Long,2023-07-24 08:00,1.10837,1.10138,10000,69.9,1.11536,1.12235,No,No,No,2023-07-27 14:00,1.10138,Stop Loss,-1.00,0.96,0.96,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit / Market conditions very choppy and slow
+TR-EU-032,HC-EU-032,EURUSD,Short,2023-08-23 14:00,1.08435,1.08715,10000,28.0,1.08155,1.07875,No,No,No,2023-08-24 01:00,1.08715,Stop Loss,-1.00,0.31,0.31,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-033,HC-EU-034,EURUSD,Short,2023-10-10 16:00,1.06194,1.06436,10000,24.2,1.05952,1.05710,Yes,Yes,Yes,2023-10-11 08:00,1.06194,Breakeven,0.00,1.11,5.12,-0.02,No,BE at 1R / Fixed 2R / Friday Close,Yes,Breakeven - Price had a huge push in our favour after BE OUT 
+TR-EU-034,HC-EU-035,EURUSD,Long,2023-10-24 11:00,1.06363,1.05715,10000,64.8,1.07011,1.07659,No,No,No,2023-10-25 10:00,1.05715,Stop Loss,-1.00,0.08,0.08,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Daily chart had instant reclaim of level 
+TR-EU-035,HC-EU-036,EURUSD,Long,2023-11-07 11:00,1.06750,1.06197,10000,55.3,1.07303,1.07856,No,No,No,2023-11-10 20:00,1.06854,Friday Close,0.19,0.92,0.92,-0.34,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-036,HC-EU-037,EURUSD,Long,2023-11-29 14:00,1.09640,1.09346,10000,29.4,1.09934,1.10228,No,Yes,No,2023-11-30 08:00,1.09346,Stop Loss,-1.00,1.05,1.05,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Daily chart had instant reclaim of level 
+TR-EU-037,HC-EU-038,EURUSD,Long,2023-12-07 07:00,1.07563,1.06929,10000,63.4,1.08197,1.08831,No,No,No,2023-12-08 20:00,1.07636,Friday Close,0.12,0.97,0.97,-0.51,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-038,HC-EU-039,EURUSD,Long,2024-01-02 11:00,1.09914,1.09364,10000,55.0,1.10464,1.11014,No,No,No,2024-01-03 09:00,1.09364,Stop Loss,-1.00,0.00,0.00,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+TR-EU-039,HC-EU-040,EURUSD,Short,2024-02-09 13:00,1.07920,1.08976,10000,105.6,1.06864,1.05808,No,No,No,2024-02-09 20:00,1.07865,Friday Close,0.05,0.16,0.16,-0.03,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-040,HC-EU-041,EURUSD,Short,2024-02-14 16:00,1.07281,1.08058,10000,77.7,1.06504,1.05727,No,No,No,2024-02-16 20:00,1.07766,Friday Close,-0.62,0.04,0.04,-0.75,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Daily chart had instant reclaim of level 
+TR-EU-041,HC-EU-042,EURUSD,Long,2024-02-20 20:00,1.08058,1.07616,10000,44.2,1.08500,1.08942,Yes,Yes,Yes,2024-02-22 14:00,1.08058,Breakeven,0.00,1.87,1.87,-0.36,No,BE at 1R / Fixed 2R / Friday Close,Yes,Breakeven
+TR-EU-042,HC-EU-043,EURUSD,Long,2024-03-07 13:00,1.08796,1.08422,10000,37.4,1.09170,1.09544,Yes,Yes,Yes,2024-03-08 00:00,1.09544,2R Target,2.00,2.00,2.72,-0.32,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-043,HC-EU-044,EURUSD,Short,2024-03-26 09:00,1.08536,1.08682,10000,14.6,1.08390,1.08244,Yes,Yes,Yes,2024-03-26 16:00,1.08244,2R Target,2.00,2.00,5.85,-0.76,No,BE at 1R / Fixed 2R / Friday Close,Yes,2R Trade Win
+TR-EU-044,HC-EU-045,EURUSD,Long,2024-04-05 13:00,1.08039,1.07604,10000,43.5,1.08474,1.08909,No,No,No,2024-04-05 20:00,1.08356,Friday Close,0.73,0.93,0.93,-0.29,Yes,BE at 1R / Fixed 2R / Friday Close,Yes,Friday close resulted in small win 
+TR-EU-045,HC-EU-046,EURUSD,Short,2024-04-23 14:00,1.06963,1.07347,10000,38.4,1.06579,1.06195,No,No,No,2024-04-25 13:00,1.07347,Stop Loss,-1.00,0.48,0.48,-1.00,No,BE at 1R / Fixed 2R / Friday Close,Yes,Good setup SL hit 
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
+,,,,,,,,,,,No,,,,,,,,,,,,,
